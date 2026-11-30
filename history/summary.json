@@ -23,11 +23,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.meetsurge.io.ico",
     "slug": "meetsurge-app",
     "status": "up",
-    "uptime": "99.78%",
+    "uptime": "99.79%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.74%",
-    "uptimeYear": "99.78%",
+    "uptimeYear": "99.79%",
     "time": 269,
     "timeDay": 349,
     "timeWeek": 290,
@@ -38,5 +38,23 @@
       "2026-11-03": 24,
       "2026-11-14": 61
     }
+  },
+  {
+    "name": "meetsurge engine",
+    "url": "https://app.meetsurge.io/ready/engine",
+    "icon": "https://icons.duckduckgo.com/ip3/app.meetsurge.io.ico",
+    "slug": "meetsurge-engine",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {}
   }
 ]

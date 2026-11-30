@@ -7,6 +7,8 @@ sites:
     url: https://meetsurge.io
   - name: meetsurge app
     url: https://app.meetsurge.io/ready
+  - name: meetsurge engine
+    url: https://app.meetsurge.io/ready/engine
 
 status-website:
   cname: status.meetsurge.io
